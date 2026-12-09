@@ -6,8 +6,8 @@ const servicesData = [
   },
   {
     name: "Payments API",
-    status: "Degraded",
-    update: "Payment confirmations may take longer than usual."
+    status: "Operational",
+    update: "Payment confirmations are back to normal."
   },
   {
     name: "Notification Service",
@@ -20,7 +20,7 @@ const statusCountsEl = document.getElementById("status-counts");
 const servicesListEl = document.getElementById("services-list");
 const statusFilterEl = document.getElementById("status-filter");
 
-const incidentForm = document.getElementById("incident-form");
+const incidentForm = document.getElementById("incident-preview");
 const serviceSelectEl = document.getElementById("service-select");
 const summaryInputEl = document.getElementById("incident-summary");
 const serviceErrorEl = document.getElementById("service-error");
@@ -74,7 +74,6 @@ statusFilterEl.addEventListener("change", (event) => {
 incidentForm.addEventListener("submit", (event) => {
   event.preventDefault();
 
-  // Clear previous messages
   serviceErrorEl.textContent = "";
   summaryErrorEl.textContent = "";
   confirmationEl.textContent = "";
@@ -101,6 +100,5 @@ incidentForm.addEventListener("submit", (event) => {
   confirmationEl.textContent = `Demo report accepted for ${selectedService}.`;
 });
 
-// Initial render
 renderSummaryCounts();
 renderServicesList("All");

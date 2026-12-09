@@ -13,7 +13,7 @@
         <h1>Service Status Dashboard</h1>
         <p class="subtitle">IT Operations · Demo Environment</p>
       </div>
-      <span class="release-badge" id="release-badge">Release v1</span>
+      <span class="release-badge" id="release-badge">Release v2</span>
     </header>
 
     <section class="status-banner" aria-labelledby="overall-status-heading">
@@ -21,9 +21,7 @@
         <span class="status-dot warning" aria-hidden="true"></span>
         <h2 id="overall-status-heading">Some services are affected</h2>
       </div>
-      <div class="status-counts" id="status-counts">
-        <!-- Populated dynamically by app.js -->
-      </div>
+      <div class="status-counts" id="status-counts"></div>
     </section>
 
     <main>
@@ -50,16 +48,14 @@
                 <th scope="col">Update</th>
               </tr>
             </thead>
-            <tbody id="services-list">
-              <!-- Populated dynamically by app.js -->
-            </tbody>
+            <tbody id="services-list"></tbody>
           </table>
         </div>
       </section>
 
       <section class="report-section" aria-labelledby="report-heading">
         <h2 id="report-heading">Report an Incident</h2>
-        <form id="incident-form" novalidate>
+        <form id="incident-preview" novalidate>
           <div class="form-group">
             <label for="service-select">Affected Service</label>
             <div class="input-row">
