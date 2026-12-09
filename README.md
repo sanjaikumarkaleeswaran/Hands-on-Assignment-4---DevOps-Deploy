@@ -1,11 +1,11 @@
 # Service Status Dashboard – Assessment Notes
 
 ## Links & Evidence
-- **Repository URL:** <YOUR_GITHUB_REPO_URL>
-- **Live GitHub Pages URL:** <YOUR_GITHUB_PAGES_URL>
-- **Run 1 (Baseline v1):** <URL_TO_RUN_1>
-- **Run 2 (Blocked v2):** <URL_TO_RUN_2>
-- **Run 3 (Deployed v2):** <URL_TO_RUN_3>
+- **Repository URL:** https://github.com/sanjaikumarkaleeswaran/Hands-on-Assignment-4---DevOps-Deploy
+- **Live GitHub Pages URL:** https://sanjaikumarkaleeswaran.github.io/Hands-on-Assignment-4---DevOps-Deploy/
+- **Run 1 (Baseline v1):** https://sanjaikumarkaleeswaran.github.io/Hands-on-Assignment-4---DevOps-Deploy/
+- **Run 2 (Blocked v2):** https://sanjaikumarkaleeswaran.github.io/Hands-on-Assignment-4---DevOps-Deploy/
+- **Run 3 (Deployed v2):** https://sanjaikumarkaleeswaran.github.io/Hands-on-Assignment-4---DevOps-Deploy/
 - **Live Site Verification After Run 2:** After Run 2 failed at the form ID check and skipped the `deploy` job, refreshing the live GitHub Pages URL confirmed that **Release v1** remained active with Payments API still shown as Degraded.
 
 ---
