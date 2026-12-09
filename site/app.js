@@ -20,7 +20,7 @@ const statusCountsEl = document.getElementById("status-counts");
 const servicesListEl = document.getElementById("services-list");
 const statusFilterEl = document.getElementById("status-filter");
 
-const incidentForm = document.getElementById("incident-preview");
+const incidentForm = document.getElementById("incident-form");
 const serviceSelectEl = document.getElementById("service-select");
 const summaryInputEl = document.getElementById("incident-summary");
 const serviceErrorEl = document.getElementById("service-error");
