@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Status Dashboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div>
+        <h1>Service Status Dashboard</h1>
+        <p class="subtitle">IT Operations · Demo Environment</p>
+      </div>
+      <span class="release-badge" id="release-badge">Release v1</span>
+    </header>
+
+    <section class="status-banner" aria-labelledby="overall-status-heading">
+      <div class="banner-top">
+        <span class="status-dot warning" aria-hidden="true"></span>
+        <h2 id="overall-status-heading">Some services are affected</h2>
+      </div>
+      <div class="status-counts" id="status-counts">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+
+    <main>
+      <section class="services-section" aria-labelledby="services-heading">
+        <div class="section-header">
+          <h2 id="services-heading">Current Services</h2>
+          <div class="filter-group">
+            <label for="status-filter">Filter by status:</label>
+            <select id="status-filter" name="status-filter">
+              <option value="All">All statuses</option>
+              <option value="Operational">Operational</option>
+              <option value="Degraded">Degraded</option>
+              <option value="Outage">Outage</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="services-table" aria-label="Service status list">
+            <thead>
+              <tr>
+                <th scope="col">Service</th>
+                <th scope="col">Status</th>
+                <th scope="col">Update</th>
+              </tr>
+            </thead>
+            <tbody id="services-list">
+              <!-- Populated dynamically by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="report-section" aria-labelledby="report-heading">
+        <h2 id="report-heading">Report an Incident</h2>
+        <form id="incident-form" novalidate>
+          <div class="form-group">
+            <label for="service-select">Affected Service</label>
+            <div class="input-row">
+              <select id="service-select" name="service" required>
+                <option value="">Select a service</option>
+                <option value="Employee Portal">Employee Portal</option>
+                <option value="Payments API">Payments API</option>
+                <option value="Notification Service">Notification Service</option>
+              </select>
+              <span class="field-error" id="service-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="incident-summary">Incident Summary (10–120 characters)</label>
+            <div class="input-row">
+              <textarea
+                id="incident-summary"
+                name="summary"
+                rows="3"
+                placeholder="Describe the issue you are experiencing..."
+                required
+              ></textarea>
+              <span class="field-error" id="summary-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">Submit demo report</button>
+            <div id="form-confirmation" class="confirmation-message" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
